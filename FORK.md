@@ -14,7 +14,7 @@ This package `replace`s upstream [`revolt/event-loop`](https://github.com/revolt
 
 We needed the `EventLoop::onMysqli()` primitive to integrate `MYSQLI_ASYNC` into the cooperative event loop. Upstream's surface area is intentionally narrow — they did not want to take on a `mysqli`-specific binding.
 
-`onMysqli()` is what powers [`flyokai/laminas-db-driver-async`](../laminas-db-driver-async/README.md)'s `AsyncMysqli` strategy.
+`onMysqli()` is what powers [`flyokai/laminas-db-driver-async`](https://github.com/flyokai/laminas-db-driver-async)'s `AsyncMysqli` strategy.
 
 ## What changed
 

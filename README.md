@@ -112,5 +112,5 @@ MIT — Copyright (c) 2021- Revolt (Aaron Piotrowski, Cees-Jan Kiewiet, Christia
 
 ## See also
 
-- [`flyokai/laminas-db-driver-async`](../laminas-db-driver-async/README.md) — `AsyncMysqli` consumer of `onMysqli()`
+- [`flyokai/laminas-db-driver-async`](https://github.com/flyokai/laminas-db-driver-async) — `AsyncMysqli` consumer of `onMysqli()`
 - Upstream: <https://revolt.run> — for non-Flyokai projects, use `revolt/event-loop` directly.
